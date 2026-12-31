@@ -17,6 +17,7 @@ fast, with no account and no telemetry.
 ```sh
 brew install --cask iagodpassos/tap/libremerge
 brew install --cask iagodpassos/tap/tunneldeck
+brew install --cask iagodpassos/tap/wine-arm64@devel
 ```
 
 ## Find me
